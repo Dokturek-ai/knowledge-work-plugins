@@ -2,6 +2,14 @@
 
 Formát vychází z [Keep a Changelog](https://keepachangelog.com/cs/1.1.0/), verze podle [SemVer](https://semver.org/lang/cs/).
 
+## 2026-11-30 — Audit repozitáře v `cz-health-ai` (marketplace 1.1.2)
+
+Všech osm pluginů má patch verzi (sales 3.1.2, ostatní 2.1.2), protože se mění sdílený kontext.
+
+### Změněno
+
+- Sdílený kontext: řádek předávání do `cz-health-ai` uvádí i audit celého repozitáře nebo větve příkazem `/cz-health-ai:audit` (`dokturek-team` 0.6.0).
+
 ## 2026-11-25 — Aktualizace podle sesterských marketplace (marketplace 1.1.1)
 
 Všech osm pluginů má patch verzi (sales 3.1.1, ostatní 2.1.1), protože se mění sdílený kontext.

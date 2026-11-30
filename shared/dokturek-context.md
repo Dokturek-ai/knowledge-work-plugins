@@ -79,7 +79,7 @@ This marketplace covers business and operations work. Hand off instead of duplic
 | --- | --- |
 | PRD, user stories, wireframes for an EHR screen | `ehr-design` (`ehr-prd`, `ehr-user-stories`, `ehr-design-guide`, `ehr-ux-reference`) |
 | MDR, IVDR, AI Act, SaMD classification, PMS | `mdr-compliance` |
-| Qualifying a specific AI or software feature (MDCG 2019-11, AI Act category, Czech MoH AI guidance for practices), SÚKL Innovation Office consultation | `cz-health-ai` |
+| Qualifying a specific AI or software feature (MDCG 2019-11, AI Act category, Czech MoH AI guidance for practices), auditing a whole repository or branch (`/cz-health-ai:audit`), SÚKL Innovation Office consultation | `cz-health-ai` |
 | CDS rules and alerts | `cdss` |
 | FHIR model, CZ Core, Patient Summary | `fhir` |
 | Medplum planning, implementation, review | `medplum`, `medplum-decisions`, `medplum-engineering`, `medplum-ai-design` |
