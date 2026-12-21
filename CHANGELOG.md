@@ -2,6 +2,15 @@
 
 Formát vychází z [Keep a Changelog](https://keepachangelog.com/cs/1.1.0/), verze podle [SemVer](https://semver.org/lang/cs/).
 
+## 2026-12-21 — Kontext platný i po 1. 1. 2027 (marketplace 1.1.3)
+
+Všech osm pluginů má patch verzi (sales 3.1.3, ostatní 2.1.3), protože se mění sdílený kontext.
+
+### Změněno
+
+- Sdílený kontext: věty o začátku placeného provozu a o platících zákaznících platí i po 1. 1. 2027. Kontext nově neříká, že platící zákazníci nejsou. Aktuální stav po tomto datu se bere z `STAV.md` v `dokturek-docs`.
+- README uvádí verzi marketplace 1.1.3 (dřív zůstala na 1.1.1, katalog měl 1.1.2).
+
 ## 2026-11-30 — Audit repozitáře v `cz-health-ai` (marketplace 1.1.2)
 
 Všech osm pluginů má patch verzi (sales 3.1.2, ostatní 2.1.2), protože se mění sdílený kontext.
