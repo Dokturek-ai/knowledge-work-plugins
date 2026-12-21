@@ -137,6 +137,14 @@ for f in ROOT.rglob("*"):
     if ABS_PATH.search(text):
         err(f, "absolutní lokální cesta")
 
+# dokturek-docs má od prosince 2026 strukturu wiki/, rozhodnuti/, zdroje/. Číslované cesty v kořeni zanikly.
+OLD_DOCS_PATH = re.compile(r"(?:blob/main/|(?<![\w/.-]))\d{2}-[a-z][\w-]*(?:/|\.md\b)")
+for md in ROOT.rglob("*.md"):
+    if ".git" in md.parts or md.name == "CHANGELOG.md":
+        continue
+    for m in OLD_DOCS_PATH.finditer(md.read_text(encoding="utf-8")):
+        err(md, f"stará cesta do dokturek-docs {m.group(0)}")
+
 for md in ROOT.rglob("*.md"):
     if ".git" in md.parts:
         continue

@@ -8,7 +8,7 @@ argument-hint: "<description> [data source]"
 
 ## Doktůrek specifics
 
-- Dashboards use synthetic or aggregate data and the Doktůrek tokens from `DESIGN.md` (`dokturek-docs` → `05-design/Doktůrek-brand/DESIGN.md`): primary teal `#1E7F74`, dark teal `#145A52`, text `#272E33`, muted text `#5B6665`, border `#E5E5E5`, background `#FFFFFF` and muted surface `#F7FAFA`. The Color System below already uses them.
+- Dashboards use synthetic or aggregate data and the Doktůrek tokens from `DESIGN.md` (`dokturek-docs` → `zdroje/design/Doktůrek-brand/DESIGN.md`): primary teal `#1E7F74`, dark teal `#145A52`, text `#272E33`, muted text `#5B6665`, border `#E5E5E5`, background `#FFFFFF` and muted surface `#F7FAFA`. The Color System below already uses them.
 - Do not encode "bad" or "negative" in red. Red is reserved for clinical safety; show a decrease or a miss with a text label (for example "pokles", "pod cílem") and an arrow in the normal text color.
 
 # /build-dashboard - Build Interactive Dashboards
@@ -590,7 +590,7 @@ function renderTable(containerId, data, columns) {
 
 ```css
 :root {
-    /* Doktůrek tokens (dokturek-docs: 05-design/Doktůrek-brand/DESIGN.md) */
+    /* Doktůrek tokens (dokturek-docs: zdroje/design/Doktůrek-brand/DESIGN.md) */
     /* Background layers */
     --bg-primary: #F7FAFA;   /* muted surface */
     --bg-card: #FFFFFF;      /* background */

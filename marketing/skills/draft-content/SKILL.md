@@ -46,7 +46,7 @@ Gather the following from the user. If not provided, ask before proceeding:
 
 ## Brand Voice
 
-- Always use `dokturek-docs` → [`05-design/Doktůrek-brand/DESIGN.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/05-design/Doktůrek-brand/DESIGN.md) and the Voice section of the Doktůrek context. Tell the user which source you applied; if DESIGN.md is not reachable, say so and use the Voice section.
+- Always use `dokturek-docs` → [`zdroje/design/Doktůrek-brand/DESIGN.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/zdroje/design/Doktůrek-brand/DESIGN.md) and the Voice section of the Doktůrek context. Tell the user which source you applied; if DESIGN.md is not reachable, say so and use the Voice section.
 - Apply the tone consistently throughout the draft.
 
 ## Content Generation by Type

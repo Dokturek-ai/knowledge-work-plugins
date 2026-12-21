@@ -214,7 +214,7 @@ Every formal risk assessment should be documented using the following structure:
 
 ### Risk Register Entry
 
-As a proposal for the decision register (`10-rozhodnuti-a-otevrene-otazky.md`, a Q entry for an open question or an R entry for a decision); the owner adds it, you only propose:
+As a proposal for the decision register (`rozhodnuti/README.md`, a Q entry for an open question or an R entry for a decision); the owner adds it, you only propose:
 
 | Field | Content |
 |---|---|

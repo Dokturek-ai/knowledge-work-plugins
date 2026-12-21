@@ -42,7 +42,7 @@ Gather the following from the user. If not provided, ask before proceeding:
 
 5. **Timing/cadence preferences** (optional) — desired spacing between emails (e.g., "every 3 days", "weekly", "aggressive first week then taper off")
 
-6. **Brand voice** — always use `dokturek-docs` → [`05-design/Doktůrek-brand/DESIGN.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/05-design/Doktůrek-brand/DESIGN.md) and the Voice section of the Doktůrek context. Tell the user which source you applied; if DESIGN.md is not reachable, say so and use the Voice section.
+6. **Brand voice** — always use `dokturek-docs` → [`zdroje/design/Doktůrek-brand/DESIGN.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/zdroje/design/Doktůrek-brand/DESIGN.md) and the Voice section of the Doktůrek context. Tell the user which source you applied; if DESIGN.md is not reachable, say so and use the Voice section.
 
 7. **Additional context** (optional):
    - CTAs or landing pages to link to

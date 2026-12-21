@@ -8,7 +8,7 @@ argument-hint: "<data source> [chart type]"
 
 ## Doktůrek specifics
 
-- Use the Doktůrek tokens from `DESIGN.md` (`dokturek-docs` → `05-design/Doktůrek-brand/DESIGN.md`): primary teal `#1E7F74`, dark teal `#145A52`, text `#272E33`, muted text `#5B6665`, border `#E5E5E5`, background `#FFFFFF` / `#F7FAFA`. The code template below sets them.
+- Use the Doktůrek tokens from `DESIGN.md` (`dokturek-docs` → `zdroje/design/Doktůrek-brand/DESIGN.md`): primary teal `#1E7F74`, dark teal `#145A52`, text `#272E33`, muted text `#5B6665`, border `#E5E5E5`, background `#FFFFFF` / `#F7FAFA`. The code template below sets them.
 - Red is reserved for clinical safety. Mark a decrease, a miss or a "negative" category with a text label or annotation, not with red.
 
 # /create-viz - Create Visualizations
@@ -80,7 +80,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import pandas as pd
 
-# Doktůrek tokens (dokturek-docs: 05-design/Doktůrek-brand/DESIGN.md)
+# Doktůrek tokens (dokturek-docs: zdroje/design/Doktůrek-brand/DESIGN.md)
 DOKTUREK_COLORS = ['#1E7F74', '#145A52', '#5B6665', '#272E33']  # series order
 plt.style.use('seaborn-v0_8-whitegrid')
 sns.set_palette(DOKTUREK_COLORS)

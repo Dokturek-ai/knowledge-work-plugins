@@ -8,7 +8,7 @@ argument-hint: "<team or project scope>"
 
 ## Doktůrek specifics
 
-- Use the capacity section of [`03-implementacni-plan/plan-prvni-ordinace.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/03-implementacni-plan/plan-prvni-ordinace.md) and the team table. Do not assign work to Adrian Golian or advisors on your own; ask Petr.
+- Use the capacity section of [`wiki/planovani/plan-prvni-ordinace.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/wiki/planovani/plan-prvni-ordinace.md) and the team table. Do not assign work to Adrian Golian or advisors on your own; ask Petr.
 - Budget, hiring and contractor spend are leadership-only (Honza, Anna, Petr). This skill plans the time of the people already on the team; if the plan shows a gap that only money or a hire would close, write "raise with Honza (Jan Chromec)" and stop there, without figures.
 
 # /capacity-plan

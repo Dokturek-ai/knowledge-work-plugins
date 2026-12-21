@@ -10,7 +10,7 @@ argument-hint: "[inquiry-type]"
 
 - Doktůrek is the processor for practices. A data-subject request from a patient goes to the practice (controller); draft the hand-over and the processor's assistance, not a direct answer to the patient.
 - Requests from authorities (SÚKL, ČSSZ, MZČR, ÚOOÚ) and from practices are external: draft only, and Honza confirms before anything is sent.
-- **No local templates exist** (there is no `legal.local.md`). Use the default structures below; the reference for processor duties is [`dpa-revision-brief.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/04-pravo-a-regulatorika/dpa-revision-brief.md) §6 and §8.
+- **No local templates exist** (there is no `legal.local.md`). Use the default structures below; the reference for processor duties is [`dpa-revision-brief.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/zdroje/analyzy/pravo/dpa-revision-brief.md) §6 and §8.
 - The plugin has no email or calendar connector: the output is text the user copies, plus a list of deadlines to note. Never create email drafts, send messages or set reminders.
 
 # /legal-response -- Draft a Response to a Legal Inquiry

@@ -9,7 +9,7 @@ argument-hint: "<contract file or text>"
 ## Doktůrek specifics
 
 - Doktůrek signs as **Clementine Solutions s.r.o.** Contracts with practices are the core case: the practice is the data controller (správce), Clementine Solutions is the processor (zpracovatel).
-- For a DPA, start from the draft [`04-pravo-a-regulatorika/dpa-template.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/04-pravo-a-regulatorika/dpa-template.md) and the requirements in [`dpa-revision-brief.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/04-pravo-a-regulatorika/dpa-revision-brief.md) (EU/EEA only, RPO ≤ 1 h, RTO ≤ 4 h, incident notice 24 h / 72 h). The template is marked "Nepodepisovat": never present it as ready to sign.
+- For a DPA, start from the draft [`zdroje/analyzy/pravo/dpa-template.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/zdroje/analyzy/pravo/dpa-template.md) and the requirements in [`dpa-revision-brief.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/zdroje/analyzy/pravo/dpa-revision-brief.md) (EU/EEA only, RPO ≤ 1 h, RTO ≤ 4 h, incident notice 24 h / 72 h). The template is marked "Nepodepisovat": never present it as ready to sign.
 - Governing law is Czech law and GDPR (with Act 110/2019 Sb.). No lawyer is engaged yet: every output ends with a list of points for a lawyer and for Lukáš Peter (GDPR, MDR).
 - Health records retention follows Decree 444/2024 Sb. (at least 10 years); open questions such as Q-B08 stay open, do not resolve them in a contract review.
 - **No local playbook exists** (there is no `legal.local.md`). The reference is `dpa-revision-brief.md` plus the Czech defaults in Step 3. Contracts are in Czech, amounts in Kč. Honza decides customer contracts; the review is a recommendation, never an approval.
@@ -56,7 +56,7 @@ If the user provides partial context, proceed with what you have and note assump
 
 Doktůrek has no local playbook file (no `legal.local.md`); do not look for one or offer to build one. Use this baseline and name it in the output as **Review Basis: dpa-revision-brief + Czech defaults**:
 
-- **DPA and data protection**: the positions in [`dpa-revision-brief.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/04-pravo-a-regulatorika/dpa-revision-brief.md) (prior written authorisation of sub-processors under Art. 28(2) GDPR, EU/EEA only, incident notice to the controller within 24 h, return of data within 30 days, deletion within 60 days, backups within 90 days, Czech law and Czech courts).
+- **DPA and data protection**: the positions in [`dpa-revision-brief.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/zdroje/analyzy/pravo/dpa-revision-brief.md) (prior written authorisation of sub-processors under Art. 28(2) GDPR, EU/EEA only, incident notice to the controller within 24 h, return of data within 30 days, deletion within 60 days, backups within 90 days, Czech law and Czech courts).
 - **Czech defaults for everything else**: Czech law (Act 89/2012 Sb., Civil Code, "OZ"), Czech courts, contract language Czech, amounts in Kč, copyright through a licence under Act 121/2000 Sb., limits on excluding liability under § 2898 OZ.
 - **Escalation**: every YELLOW or RED item goes to Honza (customer contracts) with a list of points for an external lawyer. Where a position is not in the brief and not a statutory rule, mark it [P] and write "ověří právník".
 

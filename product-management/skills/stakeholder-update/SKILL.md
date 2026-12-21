@@ -135,7 +135,7 @@ In progress:
 - [Item] — [Owner]. [Expected completion]. [Blockers if any].
 
 Decisions:
-- [Decision recorded in the register]: [Rationale]. [Link to the R/ADR entry in `10-rozhodnuti-a-otevrene-otazky.md`].
+- [Decision recorded in the register]: [Rationale]. [Link to the R/ADR entry in `rozhodnuti/README.md`].
 - [Decision needed]: [Context]. [Options]. [Recommendation].
 
 Priority changes:
@@ -246,7 +246,7 @@ Feedback:
 
 An update reports decisions; it never makes or records them (Doktůrek context, rule 3).
 
-- Check `dokturek-docs` → `10-rozhodnuti-a-otevrene-otazky.md` first. If an R, ADR or Q entry exists, cite it and its state.
+- Check `dokturek-docs` → `rozhodnuti/README.md` first. If an R, ADR or Q entry exists, cite it and its state.
 - If a decision is needed, or a meeting reached one that is not in the register, propose an entry as text for the user or Petr to file:
 
 ```
