@@ -18,14 +18,14 @@ Marketplace **1.1.4** · [Historie změn](CHANGELOG.md) · [Přispívání](CONT
 Doktůrek má tři marketplace s oddělenou odpovědností. Vyberte podle úkolu.
 
 <p align="center">
-  <img src="assets/map.png" alt="Mapa: vlevo osm pluginů dokturek-work, vpravo 13 pluginů dokturek-team (mimo jiné ehr-design, fhir, čtyři pluginy medplum, cdss, mdr-compliance, cz-health-ai, vykazovani, mzcr-ez), dokturek-dev-toolkit (medplum-mcp, mcp-smoke) a OpenClaw ve Slacku. Dole pravidla sdíleného kontextu." width="100%">
+  <img src="assets/map.png" alt="Mapa: vlevo osm pluginů dokturek-work, vpravo 13 pluginů dokturek-team (mimo jiné ehr-design, fhir, čtyři pluginy medplum, cdss, mdr-compliance, cz-health-ai, vykazovani, mzcr-ez), dokturek-dev-toolkit (medplum-mcp, mcp-smoke, medplum-bot-release) a OpenClaw ve Slacku. Dole pravidla sdíleného kontextu." width="100%">
 </p>
 
 | Marketplace | Repozitář | Obsah |
 | --- | --- | --- |
 | `dokturek-work` | tento repozitář | práce mimo vývoj: produkt, obchod, marketing, podpora, právo, provoz, UX texty, data |
 | `dokturek-team` | [`plugin-marketplace-healthcare-dev`](https://github.com/Dokturek-ai/plugin-marketplace-healthcare-dev) | vývoj EHR a oborové znalosti: `ehr-design`, `fhir`, `medplum`, `medplum-decisions`, `medplum-engineering`, `medplum-ai-design`, `cdss`, `mdr-compliance`, `cz-health-ai`, `vykazovani`, `mzcr-ez`, `technical-documentation`, `plugin-development` |
-| `dokturek-dev-toolkit` | [`developer-toolkit`](https://github.com/Dokturek-ai/developer-toolkit) | nástroje s přístupem k datům a k Medplumu, s vlastními pravidly rizika |
+| `dokturek-dev-toolkit` | [`developer-toolkit`](https://github.com/Dokturek-ai/developer-toolkit) | nástroje s přístupem k datům a k Medplumu, s vlastními pravidly rizika: `medplum-mcp`, `medplum-bot-release`, `mcp-smoke` |
 
 Pluginy v tomto katalogu úkoly z ostatních dvou neopakují a předávají je tam. Standupy, zápisy z porad a dotazy nad `dokturek-docs` ve Slacku řeší týmový asistent OpenClaw.
 
@@ -33,7 +33,7 @@ Pluginy v tomto katalogu úkoly z ostatních dvou neopakují a předávají je t
 
 Příkazy začínající `/` zadávejte v relaci Claude Code.
 
-1. Přidejte marketplace. Pokud ho už máte, spusťte `/plugin marketplace update dokturek-work`.
+1. Přidejte marketplace. Pokud ho už máte, krok vynechte.
 
    ```text
    /plugin marketplace add Dokturek-ai/knowledge-work-plugins
@@ -45,10 +45,25 @@ Příkazy začínající `/` zadávejte v relaci Claude Code.
    /plugin install sales@dokturek-work
    ```
 
-3. Zapněte automatické aktualizace: v `/plugin` otevřete **Marketplaces**, vyberte `dokturek-work` a zvolte **Enable auto-update**. V tomto repozitáři je zapíná [`.claude/settings.json`](.claude/settings.json), pokud složce důvěřujete.
+3. Zapněte automatické aktualizace podle oddílu [Aktualizace](#aktualizace).
 4. Spusťte `/plugin list` a zkontrolujte, že je plugin v seznamu.
 
 V Claude Desktop a Cowork přidejte marketplace v **Customize → Plugins**. Na počítači bez SSH klíče pro GitHub nastavte před spuštěním Claude Code `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`.
+
+## Aktualizace
+
+Nová verze vychází sloučením do `main`. Claude Code ji stáhne sám jen tam, kde je zapnutý auto-update. U marketplace mimo Anthropic je ve výchozím stavu vypnutý. Zapněte ho jednou na každém počítači: v `/plugin` otevřete **Marketplaces**, vyberte `dokturek-work` a zvolte **Enable auto-update**. V tomto repozitáři ho zapíná [`.claude/settings.json`](.claude/settings.json), pokud složce důvěřujete.
+
+Aktualizace proběhne na pozadí do deseti minut po první zprávě v interaktivní relaci. Novou verzi načte `/reload-plugins` nebo příští spuštění. [Kdy auto-update běží](https://code.claude.com/docs/en/plugins/loading#when-auto-update-runs)
+
+Ruční aktualizace a kontrola verze v terminálu:
+
+```bash
+claude plugin update sales@dokturek-work
+claude plugin list
+```
+
+Verzi porovnejte s tabulkou níže. V Claude Desktop a Cowork jsme aktualizaci neověřili.
 
 ## Pluginy
 
@@ -81,7 +96,7 @@ V Claude Desktop a Cowork přidejte marketplace v **Customize → Plugins**. Na 
 | [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) | Katalog `dokturek-work` |
 | `<plugin>/` | Manifest, skilly, `CONNECTORS.md`, `README.md` a kopie sdíleného kontextu v `shared/` |
 | [`shared/dokturek-context.md`](shared/dokturek-context.md) | Kanonický kontext Doktůrku; CI hlídá, že se kopie v pluginech neliší |
-| [`scripts/check_repo.py`](scripts/check_repo.py) | Kontroly struktury, popisů skillů, tabulek v README, konektorů a odkazů |
+| [`scripts/check_repo.py`](scripts/check_repo.py) | Kontroly struktury, popisů skillů, tabulek a verzí v README, konektorů a odkazů |
 | [`.github/workflows/`](.github/workflows/) | Validace pluginů, kontrola dostupnosti MCP serverů a týdenní evaly (`plugin-evals.yml`) |
 | [`assets/`](assets/) | Obálka a mapa: zdrojové SVG a PNG vykreslené písmem Geist, barvy a logo podle `DESIGN.md` |
 
