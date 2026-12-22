@@ -57,6 +57,8 @@ V Claude Code ověřte plugin přes `/plugin list` a spusťte jeden skill z jeho
 2. Zvyšte verzi marketplace v `.claude-plugin/marketplace.json`.
 3. Zapište změnu a důvod do [CHANGELOG](CHANGELOG.md).
 
+CI selže, když se plugin změní bez zvýšení verze (kromě jeho `README.md` a `evals/`), protože Claude Code by změnu nedoručil.
+
 ## Pull request
 
 - Zprávy commitů podle Conventional Commits, například `feat(sales): skill pro předobjednávky`.

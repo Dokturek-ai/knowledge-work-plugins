@@ -2,6 +2,11 @@
 
 Formát vychází z [Keep a Changelog](https://keepachangelog.com/cs/1.1.0/), verze podle [SemVer](https://semver.org/lang/cs/).
 
+## 2026-12-22 — Doručení aktualizací (beze změny pluginů)
+
+- README má oddíl Aktualizace a v přehledu i na mapě uvádí `medplum-bot-release`.
+- CI odmítne změnu pluginu bez zvýšení verze a README s jinou verzí marketplace, než má katalog.
+
 ## 2026-12-21 — Cesty do `dokturek-docs` a stav rozhodnutí (marketplace 1.1.4)
 
 Všech osm pluginů má patch verzi (sales 3.1.4, ostatní 2.1.4), protože se mění sdílený kontext.

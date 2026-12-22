@@ -118,6 +118,9 @@ for entry in market.get("plugins", []):
         if not re.search(rf"\[`{re.escape(entry['name'])}`\]\([^)]*\) \| {re.escape(str(ver))} \|", root_readme):
             err("README.md", f"tabulka pluginů neuvádí {entry['name']} ve verzi {ver}")
 
+if f"Marketplace **{market.get('version')}**" not in root_readme:
+    err("README.md", f"neuvádí verzi marketplace {market.get('version')}")
+
 SECRET = re.compile(r"(sk-ant-[A-Za-z0-9_-]{10,}|ghp_[A-Za-z0-9]{30,}|xox[bpa]-[0-9A-Za-z-]{10,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY)")
 RODNE_CISLO = re.compile(r"(?<![\d/])\d{6}/\d{3,4}(?![\d/])")
 ABS_PATH = re.compile(r"(/home/[a-z]|/Users/[A-Za-z]|/root/|/tmp/claude)")
