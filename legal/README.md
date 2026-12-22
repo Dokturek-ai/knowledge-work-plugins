@@ -4,6 +4,29 @@ Připraví podklady k smlouvám s ordinacemi, zpracovatelským smlouvám (DPA), 
 
 Pro koho: Honza (smlouvy se zákazníky), Petr a poradce Lukáš Peter (GDPR, MDR).
 
+## Jak plugin správně použít
+
+> [!IMPORTANT]
+> Výstup není právní rada ani schválení. Nic podle něj nepodepisujte. Rozhoduje Honza a sporné body patří advokátovi.
+
+| Otázka | Odpověď |
+| --- | --- |
+| **Kdy ho použít?** | Dostali jste smlouvu, DPA nebo NDA, ověřujete dodavatele nebo potřebujete zmapovat rizika z pohledu GDPR. |
+| **Kdy ne?** | Potřebujete kvalifikaci nebo třídu podle MDR či AI Act: použijte `mdr-compliance` nebo `cz-health-ai` z marketplace `dokturek-team`. |
+| **Co připravit?** | Celý text smlouvy včetně příloh, na čí straně jste a co je pro vás nepřijatelné. Osobní údaje fyzických osob předem začerněte. |
+| **Co dostanete?** | Seznam odchylek a rizik, návrh úprav a body pro právníka. U NDA zařazení GREEN, YELLOW nebo RED. |
+| **Co zkontrolovat?** | Citovaná ustanovení proti originálu. GREEN je doporučení, ne souhlas s podpisem. |
+
+Zkopírujte a doplňte údaje v lomených závorkách:
+
+```text
+/legal:review-contract
+<přiložte soubor nebo vložte text smlouvy>
+Protistrana: <ordinace / dodavatel>
+Nejvíc nás zajímá: <odpovědnost / údaje / ukončení>
+Vypiš rizika, návrh úprav a otázky pro právníka.
+```
+
 ## Instalace v Claude Code
 
 ```text
@@ -11,7 +34,12 @@ Pro koho: Honza (smlouvy se zákazníky), Petr a poradce Lukáš Peter (GDPR, MD
 /plugin install legal@dokturek-work
 ```
 
-V Claude Desktop a Cowork přidejte marketplace v **Customize → Plugins**.
+V Claude Desktop a Cowork otevřete **Customize → Plugins**, přidejte marketplace z repozitáře a zadejte `Dokturek-ai/knowledge-work-plugins`. [Návod Anthropicu](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) · Instalaci v těchto aplikacích jsme neověřili.
+
+### Než začnete
+
+- **Fakta o Doktůrku** čte plugin z privátního repozitáře `Dokturek-ai/dokturek-docs`. V Claude Code potřebujete přihlášené `gh` nebo místní kopii repozitáře, v claude.ai konektor GitHub. Bez přístupu plugin fakta neověří; doplňte je do zadání.
+- **Slack a Notion** připojíte v Claude Code příkazem `/mcp` a přihlášením. Bez připojení vložte potřebný text do zadání.
 
 ## Skilly
 
@@ -29,7 +57,7 @@ Skill se spustí sám podle zadání, nebo ho zavolejte jménem, například `/l
 ## Jak plugin pracuje
 
 - Každý skill nejdřív načte [kontext Doktůrku](shared/dokturek-context.md): tým, zdroje pravdy, pravidla pro data a potvrzování, hlas značky a předávání jiným pluginům.
-- Odpovídá česky. Fakta o Doktůrku cituje z `dokturek-docs` a značí [Z], [P], [N].
+- Odpovídá česky. Fakta o Doktůrku cituje z `dokturek-docs` a u tvrzení značí jistotu: [Z] ověřeno s důkazem, [P] předpoklad, [N] neověřeno.
 - Výstupy nejsou právní rada. Šablonu DPA skill nikdy nepředstaví jako hotovou k podpisu.
 
 ## Konektory

@@ -4,6 +4,30 @@ Pomáhá s prodejem Doktůrku ordinacím praktických lékařů: od průzkumu or
 
 Pro koho: Filip (obchod a marketing) a Honza (zákaznické vztahy a smlouvy).
 
+## Jak plugin správně použít
+
+> [!IMPORTANT]
+> Plugin připravuje návrhy. Nic neodešle, nezarezervuje ani nezmění v Pipedrive bez vašeho výslovného potvrzení. Před odesláním zkontrolujte příjemce a fakta.
+
+| Otázka | Odpověď |
+| --- | --- |
+| **Kdy ho použít?** | Připravujete se na ordinaci nebo hovor, zpracováváte poznámky z hovoru, odpovídáte na námitku nebo procházíte rozpracované obchody. |
+| **Kdy ne?** | Píšete kampaň pro celý seznam lékařů: použijte `marketing`. Řešíte požadavek ordinace, která už Doktůrek používá: použijte `customer-support`. |
+| **Co připravit?** | Název ordinace nebo IČO, poznámky či přepis hovoru, u přehledu obchodů export z Pipedrive. Plugin se k Pipedrive sám nepřipojí. |
+| **Co dostanete?** | Podklad k ordinaci, návrh e-mailu, shrnutí hovoru nebo seznam změn, které v Pipedrive uděláte sami. |
+| **Co zkontrolovat?** | Údaje označené [P] a [N], cenu proti ceníku a zda má každý obchod další úkol. |
+
+Zkopírujte a doplňte údaje v lomených závorkách:
+
+```text
+/sales:call-summary
+<vložte poznámky nebo přepis hovoru>
+Ordinace: <název>
+Připrav návrh follow-up e-mailu, interní shrnutí a změny pro Pipedrive.
+```
+
+Postup u jedné ordinace: `account-research` před oslovením, `call-prep` před hovorem, `call-summary` po hovoru. Každý další krok použije výstup předchozího, když ho necháte ve stejné konverzaci.
+
 ## Instalace v Claude Code
 
 ```text
@@ -11,7 +35,12 @@ Pro koho: Filip (obchod a marketing) a Honza (zákaznické vztahy a smlouvy).
 /plugin install sales@dokturek-work
 ```
 
-V Claude Desktop a Cowork přidejte marketplace v **Customize → Plugins**.
+V Claude Desktop a Cowork otevřete **Customize → Plugins**, přidejte marketplace z repozitáře a zadejte `Dokturek-ai/knowledge-work-plugins`. [Návod Anthropicu](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) · Instalaci v těchto aplikacích jsme neověřili.
+
+### Než začnete
+
+- **Fakta o Doktůrku** čte plugin z privátního repozitáře `Dokturek-ai/dokturek-docs`. V Claude Code potřebujete přihlášené `gh` nebo místní kopii repozitáře, v claude.ai konektor GitHub. Bez přístupu plugin fakta neověří; doplňte je do zadání.
+- **Slack a Notion** připojíte v Claude Code příkazem `/mcp` a přihlášením. Bez připojení vložte potřebný text do zadání.
 
 ## Skilly
 
@@ -34,7 +63,7 @@ Skill se spustí sám podle zadání, nebo ho zavolejte jménem, například `/s
 ## Jak plugin pracuje
 
 - Každý skill nejdřív načte [kontext Doktůrku](shared/dokturek-context.md): tým, zdroje pravdy, pravidla pro data a potvrzování, hlas značky a předávání jiným pluginům.
-- Odpovídá česky. Fakta o Doktůrku cituje z `dokturek-docs` a značí [Z], [P], [N].
+- Odpovídá česky. Fakta o Doktůrku cituje z `dokturek-docs` a u tvrzení značí jistotu: [Z] ověřeno s důkazem, [P] předpoklad, [N] neověřeno.
 - Vše připraví jako koncept; odeslání, rezervace i změny v Pipedrive proběhnou jen po vašem výslovném potvrzení. Ceny uvádí jen z [ceníku](https://dokturek.ai/cenik) s odkazem a nenabízí slevy.
 
 ## Konektory
