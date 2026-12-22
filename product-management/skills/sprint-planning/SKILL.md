@@ -11,7 +11,7 @@ argument-hint: "[sprint name or date range]"
 - Sprints are weekly GitHub milestones in `Dokturek-ai/dokturek-docs`; tasks are GitHub Issues there with an owner, expected output, spec and due date.
 - Use the triage labels `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. Check for an existing issue first, and create or edit issues only after the user confirms the exact list.
 - Create issues and milestones only after the user confirms the exact list: in Claude Code with `gh issue create --repo Dokturek-ai/dokturek-docs` (and `--milestone`, `--label`, `--assignee`), in claude.ai through the GitHub connector.
-- Capacity and shared milestones come from [`03-implementacni-plan/plan-prvni-ordinace.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/03-implementacni-plan/plan-prvni-ordinace.md). Never assign work to Adrian on your own.
+- Capacity and shared milestones come from [`wiki/planovani/plan-prvni-ordinace.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/wiki/planovani/plan-prvni-ordinace.md). Never assign work to Adrian on your own.
 
 # Sprint planning
 

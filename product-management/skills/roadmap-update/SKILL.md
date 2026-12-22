@@ -8,7 +8,7 @@ argument-hint: "<update description>"
 
 ## Doktůrek specifics
 
-- The roadmap lives in [`01-produkt/produktova-roadmapa.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/01-produkt/produktova-roadmapa.md). Output a proposed diff to that file, not a new roadmap document.
+- The roadmap lives in [`wiki/planovani/produktova-roadmapa.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/wiki/planovani/produktova-roadmapa.md). Output a proposed diff to that file, not a new roadmap document.
 - Day one is 1 January 2027 with the scope confirmed in R-nový-L. CDS co-pilot, patient portal and white-label CDS are possible future extensions without a date: do not schedule them.
 
 # Roadmap Update
@@ -52,7 +52,7 @@ Ask what the user wants to do:
 - Ask what changed (new information, strategy shift, resource change, customer feedback)
 - Apply a prioritization framework if helpful — see **Prioritization** below for MoSCoW and value-vs-effort
 - Show before/after comparison
-- A priority change is a proposal for Honza; a change to the day-one scope is a decision proposal for the register `10-rozhodnuti-a-otevrene-otazky.md`
+- A priority change is a proposal for Honza; a change to the day-one scope is a decision proposal for the register `rozhodnuti/README.md`
 
 **Move timeline**: Shift dates for items
 - Ask why (scope change, dependency slip, resource constraint)
@@ -61,7 +61,7 @@ Ask what the user wants to do:
 
 **Create new roadmap**: Build a roadmap from scratch
 - Ask about timeframe (quarter, half, year)
-- Use the structure of `01-produkt/produktova-roadmapa.md`; Now/Next/Later below only when the user asks for a summary view
+- Use the structure of `wiki/planovani/produktova-roadmapa.md`; Now/Next/Later below only when the user asks for a summary view
 - Gather the list of initiatives to include
 
 ### 3. Generate Roadmap Summary
@@ -129,13 +129,13 @@ Estimates of value and effort are assumptions: mark them [P] and name who gave t
 - List technical, team and external dependencies explicitly (state services such as SÚKL, ČSSZ, MZČR are external).
 - Give each one an owner from the team table and a "need by" date.
 - Flag dependencies on state integrations early; they are the highest-risk items.
-- Capacity comes from `03-implementacni-plan/plan-prvni-ordinace.md`, not from a generic allocation rule. When adding to the roadmap, ask: "What comes off?"
+- Capacity comes from `wiki/planovani/plan-prvni-ordinace.md`, not from a generic allocation rule. When adding to the roadmap, ask: "What comes off?"
 
 ## Communicating Roadmap Changes
 
 1. State what is changing and why (the new information).
 2. Show the tradeoff: what moves or comes off.
-3. Show the proposed diff to `01-produkt/produktova-roadmapa.md`.
+3. Show the proposed diff to `wiki/planovani/produktova-roadmapa.md`.
 4. Name who is affected and who must confirm (Honza for priorities, Petr for technical sequencing).
 
 Do not change the roadmap for every piece of new information; batch changes unless something is urgent.

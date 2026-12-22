@@ -10,7 +10,7 @@ argument-hint: "<description of what data you need>"
 
 - Never write a query that returns patient-level rows from a real database. Prefer aggregates and synthetic test instances.
 - **Medplum's PostgreSQL:** a direct SQL query bypasses Medplum's AccessPolicy and leaves no AuditEvent. Write such queries only for a synthetic or test instance, never for an environment with real data. Access to Medplum data belongs to the `dokturek-dev-toolkit` marketplace (`Dokturek-ai/developer-toolkit`); route the user there.
-- **Incumbent AIS database copy (Firebird 3):** only `COUNT`, `MAX(date)` and `SUM(IIF(...))` style aggregates, as in `dokturek-docs` → `36-analyza-ambulantniho-ais/01-metodika-a-zdroje.md` (section 5). Never list values of name, rodné číslo, insurance-number or date columns, and suppress groups smaller than 5. The legal basis for the copy is an open question (Q-753).
+- **Incumbent AIS database copy (Firebird 3):** only `COUNT`, `MAX(date)` and `SUM(IIF(...))` style aggregates, as in `dokturek-docs` → `zdroje/analyzy/36-analyza-ambulantniho-ais/01-metodika-a-zdroje.md` (section 5). Never list values of name, rodné číslo, insurance-number or date columns, and suppress groups smaller than 5. The legal basis for the copy is an open question (Q-753).
 
 # /write-query - Write Optimized SQL
 

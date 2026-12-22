@@ -20,7 +20,7 @@ Skill se spustí sám podle zadání, nebo ho zavolejte jménem, například `/p
 | Skill | K čemu slouží |
 | --- | --- |
 | `write-spec` | Specifikace neklinické funkce (onboarding ordinace, předplatné, migrace, web); klinické obrazovky předá `ehr-design`. |
-| `roadmap-update` | Návrh změny `01-produkt/produktova-roadmapa.md` jako diff. |
+| `roadmap-update` | Návrh změny `wiki/planovani/produktova-roadmapa.md` jako diff. |
 | `sprint-planning` | Týdenní sprint jako milník v GitHub Issues `dokturek-docs`; issues zakládá až po potvrzení. |
 | `stakeholder-update` | Report pro tým, vedení, poradce nebo pilotní ordinaci ze `STAV.md` a registru. |
 | `synthesize-research` | Vyhodnocení rozhovorů s lékaři a zpětné vazby z pilotu. |
@@ -30,7 +30,7 @@ Skill se spustí sám podle zadání, nebo ho zavolejte jménem, například `/p
 
 - Každý skill nejdřív načte [kontext Doktůrku](shared/dokturek-context.md): tým, zdroje pravdy, pravidla pro data a potvrzování, hlas značky a předávání jiným pluginům.
 - Odpovídá česky. Fakta o Doktůrku cituje z `dokturek-docs` a značí [Z], [P], [N].
-- Rozhodnutí skill nikdy nepřijímá. Navrhne položku R nebo Q do registru `10-rozhodnuti-a-otevrene-otazky.md` s vlastníkem.
+- Rozhodnutí skill nikdy nepřijímá. Navrhne položku R nebo Q do registru `rozhodnuti/README.md` s vlastníkem.
 - Issues, milníky, změny stavů a příspěvky do Slacku připraví jako návrh a provede je až po Vašem potvrzení.
 - Stand-upy, zápisy z porad a připomínky dělá týmový asistent OpenClaw; plugin je neduplikuje.
 

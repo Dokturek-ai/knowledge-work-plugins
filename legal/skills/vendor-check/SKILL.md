@@ -10,7 +10,7 @@ argument-hint: "[vendor name]"
 
 - Doktůrek sub-processors named in the documents include Hetzner (hosting), Mistral (OCR) and Langfuse (disabled). The DPA review lists them as missing from the template: check that every vendor that touches personal data appears in the DPA annex.
 - Only EU/EEA processing is acceptable for clinical data (DPA revision brief).
-- The reference is [`dpa-revision-brief.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/04-pravo-a-regulatorika/dpa-revision-brief.md) §1 (sub-processors) and §2 (transfers). No CLM, CRM or document-storage connector ships with this plugin: work from the documents and links the user provides and from `dokturek-docs`.
+- The reference is [`dpa-revision-brief.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/zdroje/analyzy/pravo/dpa-revision-brief.md) §1 (sub-processors) and §2 (transfers). No CLM, CRM or document-storage connector ships with this plugin: work from the documents and links the user provides and from `dokturek-docs`.
 
 # /vendor-check -- Sub-processor Check
 
@@ -44,7 +44,7 @@ Ask the user to clarify if the vendor or the service is ambiguous.
 
 Work from what is available and list what was not checked:
 - The vendor's data processing terms (DPA) and its own sub-processor list, from links or files the user provides
-- `dokturek-docs`: `04-pravo-a-regulatorika/dpa-template.md` (sub-processor annex), `dpa-review.md`, `dpa-revision-brief.md`, `STAV.md`
+- `dokturek-docs`: `zdroje/analyzy/pravo/dpa-template.md` (sub-processor annex), `dpa-review.md`, `dpa-revision-brief.md`, `STAV.md`
 - Infrastructure facts (region, data centre, self-hosted or cloud) from Petr or Kuba; mark anything not documented [N]
 
 ### Step 3: Check the Sub-processor Requirements

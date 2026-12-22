@@ -12,7 +12,7 @@ argument-hint: "<NDA file or text>"
 - An NDA that touches patient data is not an NDA case: route it to a DPA review (`review-contract`).
 - No lawyer is engaged yet: YELLOW and RED go to Honza with the list of points for an external lawyer.
 - **GREEN is a recommendation to Honza, not an approval.** Nothing is signed without him; there is no delegation of signing authority.
-- **No local NDA playbook exists** (there is no `legal.local.md`). Use the Czech defaults in Step 2; for anything touching personal data, the reference is [`dpa-revision-brief.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/04-pravo-a-regulatorika/dpa-revision-brief.md).
+- **No local NDA playbook exists** (there is no `legal.local.md`). Use the Czech defaults in Step 2; for anything touching personal data, the reference is [`dpa-revision-brief.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/zdroje/analyzy/pravo/dpa-revision-brief.md).
 - A contractual penalty (smluvní pokuta, § 2048 OZ) is common in Czech NDAs: treat it as YELLOW and check its amount, whether it is mutual and whether it excludes damages beyond the penalty.
 
 # /triage-nda -- NDA Pre-Screening

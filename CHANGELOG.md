@@ -2,6 +2,19 @@
 
 Formát vychází z [Keep a Changelog](https://keepachangelog.com/cs/1.1.0/), verze podle [SemVer](https://semver.org/lang/cs/).
 
+## 2026-12-21 — Cesty do `dokturek-docs` a stav rozhodnutí (marketplace 1.1.4)
+
+Všech osm pluginů má patch verzi (sales 3.1.4, ostatní 2.1.4), protože se mění sdílený kontext.
+
+### Opraveno
+
+- Cesty a odkazy do `dokturek-docs` odpovídají nové struktuře (`wiki/`, `rozhodnuti/`, `zdroje/`; ověřeno proti revizi `7e965d4`). Staré cesty (`10-rozhodnuti-a-otevrene-otazky.md`, `01-produkt/`, `04-pravo-a-regulatorika/`, `05-design/` a další) už neexistují.
+- Pravidlo 8 sdíleného kontextu a skill `brand-review` neuvádějí Q-749 jako otevřenou otázku. `incident-response` a `compliance-check` berou stav Q-745 z registru místo tvrzení, že je otevřená.
+
+### Přidáno
+
+- `scripts/check_repo.py` odmítne cestu podle staré číslované struktury `dokturek-docs`. Existenci nových cest veřejné CI neověřuje, protože `dokturek-docs` je privátní; ověřuje ji `scripts/kontrola_dokturek_docs.py` v `plugin-marketplace-healthcare-dev`.
+
 ## 2026-12-21 — Kontext platný i po 1. 1. 2027 (marketplace 1.1.3)
 
 Všech osm pluginů má patch verzi (sales 3.1.3, ostatní 2.1.3), protože se mění sdílený kontext.

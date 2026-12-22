@@ -8,14 +8,14 @@ argument-hint: "<incident description or alert>"
 
 ## Doktůrek specifics
 
-- Owners: infrastructure, Coolify, deploys → Kuba; Keycloak and gov-gateway → Martin Marhold; state integrations → Jan Rožánek; overall and decisions → Petr. Deploy-failure alerts are not running yet: the team only agreed, as an action item without a date for Petr and Kuba, to send them to Telegram instead of paid Slack (`dokturek-docs` → `46-porada-retro-a-planning-2026-11-13.md`). Do not assume an alert reached anyone.
-- An eRecept attempt with an unclear result is never retried blindly. Follow "Ruční dořešení nejasného pokusu" in [`02-architektura/specifikace/eRecept-bot-flow.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/02-architektura/specifikace/eRecept-bot-flow.md).
+- Owners: infrastructure, Coolify, deploys → Kuba; Keycloak and gov-gateway → Martin Marhold; state integrations → Jan Rožánek; overall and decisions → Petr. Deploy-failure alerts are not running yet: the team only agreed, as an action item without a date for Petr and Kuba, to send them to Telegram instead of paid Slack (`dokturek-docs` → `zdroje/porady/46-porada-retro-a-planning-2026-11-13.md`). Do not assume an alert reached anyone.
+- An eRecept attempt with an unclear result is never retried blindly. Follow "Ruční dořešení nejasného pokusu" in [`wiki/funkce/erecept/eRecept-bot-flow.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/wiki/funkce/erecept/eRecept-bot-flow.md).
 - You never restart, deploy or change Coolify, Medplum, Keycloak or gov-gateway. Messages to practices about an incident are drafts Honza or Petr confirm.
 - If the incident may involve personal data (unauthorised access, loss, disclosure or alteration of patient or user data), follow "Personal data breach" below as well.
 
 ### Personal data breach
 
-Doktůrek is the processor; the practice is the controller. The timings come from the DPA revision brief (`dokturek-docs` → `04-pravo-a-regulatorika/dpa-revision-brief.md`, section 8), which is a brief for a lawyer, not a signed contract (whether a DPA is signed is open, Q-745):
+Doktůrek is the processor; the practice is the controller. The timings come from the DPA revision brief (`dokturek-docs` → `zdroje/analyzy/pravo/dpa-revision-brief.md`, section 8), which is a brief for a lawyer, not a signed contract (take the status of the DPA with the given practice from the register, Q-745):
 
 1. **Notify the controller (the practice) without undue delay**, under the proposed contract wording within 24 hours of discovery (Art. 33(2) GDPR). Content: description of the incident, categories of data, estimated number of data subjects, possible consequences, measures taken or proposed.
 2. **Help the controller notify ÚOOÚ within 72 hours** (Art. 33 GDPR; the 72 hours run for the controller) and inform data subjects where needed. The controller notifies, not Doktůrek.

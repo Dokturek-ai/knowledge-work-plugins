@@ -7,7 +7,7 @@ description: Triage a known technical-debt item or deferred piece of work and pr
 
 ## Doktůrek specifics
 
-- Doktůrek keeps technical debt in `dokturek-docs:02-architektura/medplum-rozhodnuti/technicky-dluh.md` and deferred work in `dokturek-platform:docs/pre-production-checklist.md`. Propose rows there instead of a new register.
+- Doktůrek keeps technical debt in `dokturek-docs:wiki/architektura/medplum/navrhy/technicky-dluh.md` and deferred work in `dokturek-platform:docs/pre-production-checklist.md`. Propose rows there instead of a new register.
 - Output is a proposed row (or edit to an existing row) in the register's own columns, with the source and [Z]/[P]/[N] marks. Adding it is a `dokturek-docs` or `dokturek-platform` pull request that you open only after an explicit yes. Petr owns technical priorities.
 - Do not audit code, review pull requests or plan refactors here; route that to the development plugins (`medplum`, `medplum-engineering` in the `dokturek-team` marketplace).
 

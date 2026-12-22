@@ -11,7 +11,7 @@ argument-hint: "<action or initiative to check>"
 - MDR, IVDR, AI Act and SaMD classification belong to the `mdr-compliance` plugin; qualifying a specific AI or software feature and SÚKL consultations belong to `cz-health-ai`. Here cover GDPR, DPA and DPIA status, health-records retention (Decree 444/2024 Sb.) and contractual obligations.
 - Real patient data stays blocked until a signed DPA and a DPIA exist. Report that gate explicitly whenever a feature or a pilot touches real data.
 - No lawyer and no DPO are engaged: say so whenever a requirement depends on them.
-- Check the current state in [`04-pravo-a-regulatorika/README.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/04-pravo-a-regulatorika/README.md) and the open questions in the register (for example Q-314, Q-745, Q-750, Q-753) before stating anything as settled.
+- Check the current state in [`wiki/pravo/README.md`](https://github.com/Dokturek-ai/dokturek-docs/blob/main/wiki/pravo/README.md) and the entries in the register (for example Q-314, Q-745, Q-750, Q-753; an entry may already be answered) before stating anything as settled.
 
 # /compliance-check -- Compliance Review
 
@@ -102,9 +102,9 @@ Describe what you're planning to do. Examples:
 | **Act 110/2019 Sb.** (zákon o zpracování osobních údajů) | Czech rules implementing GDPR; cited as a legal basis in the DPA brief, where the reference is marked [N] | `dpa-revision-brief.md` §3; ověří právník |
 | **ÚOOÚ** (Úřad pro ochranu osobních údajů) | Supervisory authority: breach notification by the controller within 72 h, complaints, inquiries | GDPR Art. 33, 77 |
 | **Act 372/2011 Sb.** (zákon o zdravotních službách) | Medical records (zdravotnická dokumentace) and who may access them and obtain copies; access requests are the provider's duty, Doktůrek assists | Exact provisions ověří právník |
-| **Decree 444/2024 Sb.** | Retention of medical records: 10 years from change of registering provider or death; record of destruction kept 40 years [Z] | `04-pravo-a-regulatorika/README.md` |
+| **Decree 444/2024 Sb.** | Retention of medical records: 10 years from change of registering provider or death; record of destruction kept 40 years [Z] | `wiki/pravo/README.md` |
 | **NIS2: Act 264/2025 Sb.** (cybersecurity) | Whether Clementine Solutions s.r.o. falls under the Act and in which regime is open | Q-739 (Petr) |
-| **DPA and DPIA** | Signed DPA and documented DPIA assessment before any real patient data | Q-745; `04-pravo-a-regulatorika/README.md` |
+| **DPA and DPIA** | Signed DPA and documented DPIA assessment before any real patient data | Q-745; `wiki/pravo/README.md` |
 | **DPO** | No DPO is appointed; whether Art. 37 GDPR requires one for Clementine Solutions s.r.o. is open [N] | ověří právník |
 | **EHDS** (EU) 2025/327 | Applicability to the product is open | Q-740 |
 | **MDR, AI Act** | Not covered here | `mdr-compliance` plugin; AI feature qualification `cz-health-ai` |
