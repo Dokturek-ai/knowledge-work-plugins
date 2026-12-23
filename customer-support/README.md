@@ -4,6 +4,31 @@ Pomáhá s požadavky ordinací od začátku placeného provozu: třídění, od
 
 Pro koho: tým, který od 1. 1. 2027 obsluhuje platící ordinace.
 
+## Jak plugin správně použít
+
+> [!IMPORTANT]
+> Nevkládejte jméno, rodné číslo ani zdravotní údaje pacienta. Pokus o eRecept s nejasným výsledkem nikdy neopakujte. Zadejte ho do `/customer-support:ticket-triage`, předá ho k řešení jako incident.
+
+| Otázka | Odpověď |
+| --- | --- |
+| **Kdy ho použít?** | Ordinace něco hlásí nebo se ptá a vy potřebujete určit prioritu, připravit odpověď nebo předat problém správnému člověku. |
+| **Kdy ne?** | Jde o výpadek nebo možný únik údajů: použijte `operations:incident-response`. Klinický dotaz patří Anně. |
+| **Co připravit?** | Co ordinace napsala (bez údajů pacienta), kdy se to stalo, koho se to týká a co už jste zkusili. |
+| **Co dostanete?** | Prioritu a vlastníka, návrh odpovědi, podklad pro eskalaci nebo článek do znalostní báze. |
+| **Co zkontrolovat?** | Že odpověď neslibuje termín a netvrdí, že je něco vyřešené nebo předané, pokud se to nestalo. Odesíláte ji vy. |
+
+Zkopírujte a doplňte údaje v lomených závorkách:
+
+```text
+/customer-support:ticket-triage
+Co ordinace hlásí: <popis bez údajů pacienta>
+Kdy: <datum a čas>
+Dopad: <jeden uživatel / celá ordinace>
+Co jsme zkusili: <kroky>
+```
+
+Obvyklé pořadí: `ticket-triage`, potom `customer-research` nebo `customer-escalation`, nakonec `draft-response`. Opakovaný dotaz zpracujte do `kb-article`.
+
 ## Instalace v Claude Code
 
 ```text
@@ -11,7 +36,12 @@ Pro koho: tým, který od 1. 1. 2027 obsluhuje platící ordinace.
 /plugin install customer-support@dokturek-work
 ```
 
-V Claude Desktop a Cowork přidejte marketplace v **Customize → Plugins**.
+V Claude Desktop a Cowork otevřete **Customize → Plugins**, přidejte marketplace z repozitáře a zadejte `Dokturek-ai/knowledge-work-plugins`. [Návod Anthropicu](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) · Instalaci v těchto aplikacích jsme neověřili.
+
+### Než začnete
+
+- **Fakta o Doktůrku** čte plugin z privátního repozitáře `Dokturek-ai/dokturek-docs`. V Claude Code potřebujete přihlášené `gh` nebo místní kopii repozitáře, v claude.ai konektor GitHub. Bez přístupu plugin fakta neověří; doplňte je do zadání.
+- **Slack a Notion** připojíte v Claude Code příkazem `/mcp` a přihlášením. Bez připojení vložte potřebný text do zadání.
 
 ## Skilly
 
@@ -28,7 +58,7 @@ Skill se spustí sám podle zadání, nebo ho zavolejte jménem, například `/c
 ## Jak plugin pracuje
 
 - Každý skill nejdřív načte [kontext Doktůrku](shared/dokturek-context.md): tým, zdroje pravdy, pravidla pro data a potvrzování, hlas značky a předávání jiným pluginům.
-- Odpovídá česky. Fakta o Doktůrku cituje z `dokturek-docs` a značí [Z], [P], [N].
+- Odpovídá česky. Fakta o Doktůrku cituje z `dokturek-docs` a u tvrzení značí jistotu: [Z] ověřeno s důkazem, [P] předpoklad, [N] neověřeno.
 - Doktůrek zatím nemá dohodnuté SLA ani úrovně podpory: skill ordinaci neslíbí termín odpovědi ani vyřešení a nenapíše, že je něco zapsáno, eskalováno nebo opraveno, dokud to nepotvrdíte.
 - Šablony odpovědí jsou česky, s vykáním a s dalším krokem bez termínu. Eskalace jde na konkrétního vlastníka z týmu, ne na obecný tým.
 

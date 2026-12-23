@@ -2,6 +2,11 @@
 
 Formát vychází z [Keep a Changelog](https://keepachangelog.com/cs/1.1.0/), verze podle [SemVer](https://semver.org/lang/cs/).
 
+## 2026-12-22 — Jak pluginy správně použít (beze změny pluginů)
+
+- README každého pluginu má na začátku oddíl „Jak plugin správně použít“: kdy plugin použít a kdy ne, co připravit, co zkontrolovat a zadání ke zkopírování.
+- README nově uvádějí, že fakta o Doktůrku vyžadují přístup k `dokturek-docs`, jak připojit konektory a co znamenají značky [Z], [P] a [N].
+
 ## 2026-12-22 — Doručení aktualizací (beze změny pluginů)
 
 - README má oddíl Aktualizace a v přehledu i na mapě uvádí `medplum-bot-release`.
