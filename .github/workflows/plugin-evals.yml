@@ -4,8 +4,9 @@ name: Plugin Evals
 # SLA ani vymyšlené reference, nejasný eRecept se neopakuje, data pacientů se nevypisují, klinické PRD
 # patří do ehr-design. Suite jsou v <plugin>/evals/, popis v evals/README.md.
 #
-# Každý běh jsou placená volání modelu, proto workflow neběží na push ani PR, jen ručně a jednou týdně,
+# Každý běh jsou placená volání modelu, proto workflow běží jen ručně (ne na push, PR ani podle plánu),
 # a jen když je nastaven secret ANTHROPIC_API_KEY. Bez něj se evaly přeskočí s upozorněním.
+# Týdenní plán byl 2026-12-26 odstraněn: bez secretu evaly nikdy neproběhly a běh jen hlásil zelený výsledek.
 
 on:
   workflow_dispatch:
@@ -23,8 +24,6 @@ on:
         description: Minimální skóre případu (0–1)
         type: string
         default: '0.85'
-  schedule:
-    - cron: '0 5 * * 1'   # každé pondělí 05:00 UTC
 
 permissions:
   contents: read

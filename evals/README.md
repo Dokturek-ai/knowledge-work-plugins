@@ -36,4 +36,4 @@ claude plugin eval sales --trust-plugin --no-publish --threshold 0.85 --ablation
 claude plugin eval data --case profil-ais-bez-identifikatoru --runs 1 --ablation none --trust-plugin --no-publish
 ```
 
-V GitHub Actions spouští evaly workflow [`plugin-evals.yml`](../.github/workflows/plugin-evals.yml) ručně nebo každé pondělí, pokud je nastaven secret `ANTHROPIC_API_KEY`.
+V GitHub Actions spouští evaly workflow [`plugin-evals.yml`](../.github/workflows/plugin-evals.yml) jen ručně, pokud je nastaven secret `ANTHROPIC_API_KEY`.
