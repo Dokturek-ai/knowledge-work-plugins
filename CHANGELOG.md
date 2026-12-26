@@ -2,6 +2,10 @@
 
 Formát vychází z [Keep a Changelog](https://keepachangelog.com/cs/1.1.0/), verze podle [SemVer](https://semver.org/lang/cs/).
 
+## 2026-12-27 — Vzorová zadání po vyzkoušení (beze změny pluginů)
+
+- Zadání v README `customer-support`, `operations` a `legal` nově žádají údaje, které při zkoušce chyběly: prostředí, zda incident trvá a na čí straně smlouvy jste.
+
 ## 2026-12-26 — Evaly jen ručně (beze změny pluginů)
 
 - Workflow `plugin-evals.yml` už neběží každé pondělí. Bez secretu `ANTHROPIC_API_KEY` evaly nikdy neproběhly a plánovaný běh jen hlásil zelený výsledek. Ruční spuštění zůstává.
