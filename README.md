@@ -97,7 +97,7 @@ Verzi porovnejte s tabulkou níže. V Claude Desktop a Cowork jsme aktualizaci n
 | `<plugin>/` | Manifest, skilly, `CONNECTORS.md`, `README.md` a kopie sdíleného kontextu v `shared/` |
 | [`shared/dokturek-context.md`](shared/dokturek-context.md) | Kanonický kontext Doktůrku; CI hlídá, že se kopie v pluginech neliší |
 | [`scripts/check_repo.py`](scripts/check_repo.py) | Kontroly struktury, popisů skillů, tabulek a verzí v README, konektorů a odkazů |
-| [`.github/workflows/`](.github/workflows/) | Validace pluginů, kontrola dostupnosti MCP serverů a týdenní evaly (`plugin-evals.yml`) |
+| [`.github/workflows/`](.github/workflows/) | Validace pluginů, kontrola dostupnosti MCP serverů a ručně spouštěné evaly (`plugin-evals.yml`) |
 | [`assets/`](assets/) | Obálka a mapa: zdrojové SVG a PNG vykreslené písmem Geist, barvy a logo podle `DESIGN.md` |
 
 ## Původ a licence
