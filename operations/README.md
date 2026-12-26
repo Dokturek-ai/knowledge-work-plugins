@@ -22,7 +22,8 @@ Zkopírujte a doplňte údaje v lomených závorkách:
 ```text
 /operations:incident-response
 Co se děje: <příznaky>
-Od kdy: <datum a čas>
+Od kdy: <datum a čas> Trvá: <ano / ne>
+Prostředí: <testovací / produkční>
 Dotčené služby: <seznam>
 Mohly uniknout osobní údaje: <ano / ne / nevím>
 Co už je ověřeno: <fakta>

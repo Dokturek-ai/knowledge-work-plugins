@@ -23,6 +23,7 @@ Zkopírujte a doplňte údaje v lomených závorkách:
 /customer-support:ticket-triage
 Co ordinace hlásí: <popis bez údajů pacienta>
 Kdy: <datum a čas>
+Prostředí: <demo / ostrý provoz>
 Dopad: <jeden uživatel / celá ordinace>
 Co jsme zkusili: <kroky>
 ```

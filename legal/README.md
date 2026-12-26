@@ -22,6 +22,7 @@ Zkopírujte a doplňte údaje v lomených závorkách:
 ```text
 /legal:review-contract
 <přiložte soubor nebo vložte text smlouvy>
+Naše strana: <kdo jsme ve smlouvě, například odběratel>
 Protistrana: <ordinace / dodavatel>
 Nejvíc nás zajímá: <odpovědnost / údaje / ukončení>
 Vypiš rizika, návrh úprav a otázky pro právníka.
